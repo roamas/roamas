@@ -194,8 +194,6 @@ I'm always interested in learning, building, collaborating, and exploring new op
 <img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-<br/><br/>
-
 
 
 <br/><br/>
